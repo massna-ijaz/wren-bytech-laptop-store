@@ -2,6 +2,23 @@
   "name": "laptop-store-1",
   "private": true,
   "version": "0.0.0",
+  "description": "React, Vite, Express and MongoDB laptop store with a cart, checkout, contact form and help chatbot",
+  "keywords": [
+    "laptop-store",
+    "ecommerce",
+    "react",
+    "vite",
+    "react-router",
+    "express",
+    "mongodb",
+    "emailjs",
+    "chatbot"
+  ],
+  "author": "Massna Ijaz (https://massna-ijaz-portfolio.vercel.app)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/massna-ijaz/wren-bytech-laptop-store.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

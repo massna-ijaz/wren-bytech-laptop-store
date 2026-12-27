@@ -1,13 +1,25 @@
 {
   "name": "server",
   "version": "1.0.0",
-  "description": "",
+  "description": "Express 5 and MongoDB orders API for the Wren byTech laptop store",
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "rest-api",
+    "orders-api",
+    "laptop-store"
+  ],
+  "author": "Massna Ijaz (https://massna-ijaz-portfolio.vercel.app)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/massna-ijaz/wren-bytech-laptop-store.git",
+    "directory": "server"
+  },
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
